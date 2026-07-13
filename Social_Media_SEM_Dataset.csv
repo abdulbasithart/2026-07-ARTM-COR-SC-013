@@ -1,0 +1,553 @@
+Gender,Age_Group,Education,Daily_SM_Usage,Purchase_Frequency,SMMA1,SMMA2,SMMA3,BA1,BA2,BA3,CE1,CE2,CE3,BT1,BT2,BT3,CPI1,CPI2,CPI3,EWOM1,EWOM2,EWOM3
+Male,25-34,High School,5-6 hours,Rarely,5,5,5,3,4,3,4,4,4,4,4,4,4,4,4,4,4,4
+Male,35-44,Undergraduate,3-4 hours,Occasionally,3,4,3,4,3,3,2,2,2,2,2,2,2,3,3,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,2,2,2,3,2,2,2,2,2,2,2,2
+Male,35-44,Postgraduate,3-4 hours,Rarely,3,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,45+,Diploma,1-2 hours,Monthly,4,4,4,3,3,3,3,3,3,3,4,4,3,3,3,2,2,3
+Female,18-24,Undergraduate,3-4 hours,Frequently,4,4,4,3,3,3,2,2,2,3,3,3,4,4,4,3,4,3
+Male,25-34,Postgraduate,1-2 hours,Frequently,5,4,4,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3
+Female,25-34,Others,5-6 hours,Rarely,5,5,5,3,3,3,3,3,4,4,4,4,4,4,3,4,4,4
+Female,Below 18,Undergraduate,>6 hours,Occasionally,4,4,4,2,2,2,3,2,3,3,3,3,4,3,4,3,3,3
+Female,45+,Undergraduate,>6 hours,Weekly,3,3,3,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3
+Male,25-34,High School,3-4 hours,Occasionally,4,4,4,3,3,3,2,2,3,3,4,3,3,3,3,3,3,3
+Male,35-44,Diploma,1-2 hours,Rarely,5,4,4,4,4,4,3,4,4,4,3,3,4,3,4,4,3,3
+Male,Below 18,Undergraduate,3-4 hours,Occasionally,4,3,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Postgraduate,1-2 hours,Rarely,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,25-34,Postgraduate,1-2 hours,Frequently,3,3,3,2,2,2,2,2,2,2,3,2,2,2,2,2,2,2
+Male,45+,Undergraduate,>6 hours,Weekly,4,5,4,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4
+Female,25-34,Diploma,3-4 hours,Monthly,4,3,4,3,2,3,2,2,2,3,2,3,4,3,3,3,4,3
+Male,18-24,Undergraduate,>6 hours,Rarely,5,5,5,4,3,3,4,3,3,3,3,3,4,4,4,4,4,4
+Female,25-34,High School,5-6 hours,Rarely,4,4,4,3,3,3,3,2,2,4,3,3,4,4,3,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Occasionally,5,5,5,3,3,3,4,4,4,4,4,4,3,4,3,3,3,3
+Male,25-34,Diploma,3-4 hours,Weekly,3,3,3,3,2,3,2,2,2,3,2,3,2,2,2,3,3,3
+Male,25-34,Postgraduate,5-6 hours,Rarely,4,3,4,3,2,2,2,2,2,3,2,2,3,3,3,2,2,2
+Male,18-24,Diploma,3-4 hours,Occasionally,4,3,4,3,2,2,2,2,2,2,2,2,3,3,3,3,3,2
+Female,18-24,Undergraduate,3-4 hours,Weekly,4,5,5,3,3,3,3,3,3,4,4,4,4,3,3,3,4,4
+Male,18-24,Postgraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,18-24,Undergraduate,<1 hour,Weekly,4,4,4,3,2,3,3,3,2,2,2,3,3,3,3,3,3,2
+Male,18-24,Undergraduate,5-6 hours,Monthly,4,4,4,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3
+Male,18-24,Postgraduate,3-4 hours,Rarely,4,4,5,3,3,3,2,3,2,3,3,3,3,3,3,3,3,4
+Male,18-24,Postgraduate,5-6 hours,Weekly,3,3,3,3,2,3,2,2,2,2,2,2,3,2,3,3,2,3
+Female,18-24,Undergraduate,1-2 hours,Monthly,3,3,3,2,2,2,2,2,3,2,3,2,2,2,3,4,4,4
+Female,25-34,Postgraduate,5-6 hours,Occasionally,4,3,4,2,2,3,3,3,3,2,2,2,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Occasionally,3,3,3,2,2,2,2,2,2,3,2,2,3,3,3,2,2,2
+Female,25-34,Undergraduate,<1 hour,Occasionally,4,4,4,2,2,3,3,3,3,3,3,3,4,4,3,3,3,3
+Male,25-34,Diploma,3-4 hours,Rarely,3,3,3,2,2,2,2,1,1,2,2,2,2,2,2,3,3,2
+Male,18-24,Postgraduate,5-6 hours,Weekly,3,3,3,2,2,2,2,2,2,3,3,2,3,3,3,3,2,3
+Male,35-44,Postgraduate,>6 hours,Occasionally,4,5,4,3,4,3,3,2,3,4,3,3,3,3,3,3,3,3
+Female,25-34,High School,5-6 hours,Occasionally,5,5,5,4,4,4,4,4,4,4,4,4,4,3,4,3,3,3
+Male,25-34,Diploma,3-4 hours,Occasionally,3,2,3,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2
+Male,18-24,High School,5-6 hours,Rarely,4,4,4,4,3,4,3,3,3,3,3,2,3,3,3,3,3,3
+Male,18-24,Undergraduate,5-6 hours,Occasionally,4,4,4,3,3,3,3,3,3,2,3,3,3,4,3,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Weekly,3,3,3,3,3,3,3,2,2,3,3,2,2,2,2,2,2,2
+Male,18-24,Diploma,<1 hour,Rarely,4,3,4,2,2,2,2,2,2,2,2,2,3,3,3,2,2,2
+Male,35-44,Undergraduate,5-6 hours,Monthly,5,4,4,2,2,3,3,3,3,3,3,3,3,4,4,3,3,3
+Male,25-34,Undergraduate,>6 hours,Occasionally,3,3,4,3,3,3,3,2,2,3,2,2,2,2,2,2,2,3
+Male,18-24,High School,1-2 hours,Rarely,4,4,3,2,2,2,2,2,2,3,3,3,3,3,2,3,2,3
+Male,35-44,Postgraduate,<1 hour,Rarely,4,4,4,3,3,3,3,2,3,3,3,2,3,3,3,3,3,3
+Female,18-24,Undergraduate,1-2 hours,Rarely,3,3,3,3,3,3,3,3,3,2,2,2,3,3,3,2,2,3
+Female,35-44,Undergraduate,5-6 hours,Monthly,4,4,4,3,3,3,2,3,2,3,3,3,3,2,3,3,3,3
+Female,18-24,Postgraduate,5-6 hours,Weekly,3,3,3,3,3,3,3,3,3,2,2,3,2,2,2,2,2,2
+Male,35-44,Postgraduate,5-6 hours,Monthly,5,5,4,3,3,3,3,3,3,3,3,3,4,4,4,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Frequently,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,Below 18,Undergraduate,>6 hours,Rarely,4,4,4,3,2,2,3,3,3,4,4,4,4,3,4,3,3,3
+Male,25-34,Undergraduate,3-4 hours,Rarely,3,4,4,2,3,3,2,2,2,2,1,2,3,3,3,2,3,3
+Male,35-44,Postgraduate,<1 hour,Monthly,4,4,4,3,3,3,3,3,3,4,3,4,4,4,3,3,3,3
+Male,18-24,Undergraduate,>6 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3
+Female,18-24,Undergraduate,>6 hours,Occasionally,3,3,3,3,2,2,2,3,3,3,3,3,2,3,2,3,3,3
+Female,18-24,Diploma,5-6 hours,Weekly,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Rarely,4,4,4,2,2,2,4,3,3,2,3,2,3,4,4,3,3,4
+Male,18-24,Undergraduate,1-2 hours,Rarely,4,3,3,2,3,2,3,3,2,3,2,3,2,2,2,2,2,3
+Female,Below 18,High School,5-6 hours,Frequently,3,3,3,4,3,3,2,2,2,3,3,2,3,3,3,2,2,2
+Female,Below 18,Undergraduate,3-4 hours,Occasionally,5,5,4,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4
+Female,25-34,Undergraduate,1-2 hours,Frequently,4,5,4,4,3,3,3,3,3,3,3,3,3,4,4,4,4,4
+Female,25-34,Undergraduate,1-2 hours,Occasionally,5,4,5,3,3,3,3,3,3,4,3,4,4,4,3,3,3,3
+Male,25-34,Undergraduate,>6 hours,Rarely,5,5,5,3,3,3,4,3,3,4,4,4,4,4,4,4,4,3
+Female,18-24,Undergraduate,<1 hour,Rarely,2,3,2,2,2,2,1,1,1,2,2,2,3,2,3,2,3,2
+Female,35-44,Others,>6 hours,Occasionally,4,4,4,3,3,3,2,2,2,2,2,2,3,3,2,2,3,3
+Male,18-24,Others,5-6 hours,Weekly,5,5,5,4,4,4,2,3,3,3,3,3,4,4,4,4,4,4
+Female,25-34,Others,5-6 hours,Monthly,4,4,4,4,4,3,4,4,4,3,3,3,4,4,4,4,4,4
+Male,45+,Undergraduate,<1 hour,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4
+Male,25-34,Undergraduate,>6 hours,Monthly,3,3,3,3,2,2,2,2,2,2,2,2,3,3,2,2,2,2
+Female,18-24,Undergraduate,3-4 hours,Weekly,3,4,4,3,3,2,2,2,2,3,3,3,3,3,3,4,4,4
+Male,18-24,Undergraduate,>6 hours,Rarely,4,4,4,3,3,3,3,2,3,3,3,3,3,3,2,2,3,3
+Male,25-34,Diploma,3-4 hours,Weekly,4,4,4,4,4,4,3,3,3,4,4,4,4,4,3,4,3,3
+Male,25-34,Undergraduate,1-2 hours,Occasionally,3,3,3,2,3,3,2,2,2,2,2,2,2,2,3,2,2,2
+Male,35-44,Postgraduate,5-6 hours,Weekly,4,4,4,2,3,2,2,2,2,3,3,3,3,3,3,4,3,4
+Female,35-44,Undergraduate,5-6 hours,Occasionally,3,2,3,2,2,1,1,2,2,2,2,2,3,3,3,3,3,3
+Male,25-34,Undergraduate,>6 hours,Frequently,4,3,4,3,3,3,3,3,3,3,2,3,2,3,3,2,2,2
+Male,35-44,High School,5-6 hours,Weekly,3,3,3,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3
+Female,18-24,High School,1-2 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,3,3,2,2,2,3
+Female,18-24,Undergraduate,1-2 hours,Occasionally,5,5,5,4,4,3,3,3,3,4,4,4,4,4,4,4,4,4
+Male,Below 18,Diploma,<1 hour,Frequently,4,4,4,2,3,2,2,3,3,3,2,2,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Rarely,5,5,5,4,4,4,4,4,4,4,4,4,5,5,4,5,4,4
+Female,18-24,Undergraduate,5-6 hours,Monthly,5,4,4,3,3,3,2,3,2,4,4,4,3,3,3,4,4,3
+Female,25-34,Undergraduate,>6 hours,Monthly,4,4,4,3,3,3,3,3,3,2,2,2,3,3,3,3,3,3
+Male,18-24,Undergraduate,<1 hour,Occasionally,4,4,4,2,3,3,2,2,2,3,3,4,3,4,3,3,2,3
+Male,35-44,Others,1-2 hours,Weekly,3,3,3,2,2,2,2,3,2,2,3,3,2,2,3,2,2,2
+Male,18-24,Diploma,1-2 hours,Weekly,4,4,4,2,2,3,2,2,2,3,3,3,3,3,2,2,3,3
+Female,45+,Postgraduate,>6 hours,Occasionally,4,4,4,3,3,3,3,4,3,3,2,2,3,3,3,3,4,3
+Female,18-24,High School,5-6 hours,Monthly,4,4,4,3,3,3,3,3,2,3,3,3,3,2,3,2,2,2
+Male,18-24,High School,3-4 hours,Monthly,4,4,4,3,3,2,2,2,2,3,3,3,3,3,3,3,3,4
+Female,35-44,Postgraduate,5-6 hours,Rarely,4,4,4,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3
+Female,18-24,Postgraduate,3-4 hours,Frequently,4,5,5,4,3,3,4,4,4,3,3,3,4,3,3,3,3,3
+Female,25-34,High School,5-6 hours,Monthly,4,4,4,3,3,3,2,2,2,2,3,2,2,3,3,3,3,3
+Male,18-24,Postgraduate,<1 hour,Occasionally,4,5,4,3,3,3,3,3,3,3,3,3,4,4,4,3,4,4
+Female,25-34,Diploma,5-6 hours,Weekly,3,3,3,2,2,3,3,3,2,2,2,2,2,3,2,2,2,2
+Female,18-24,Undergraduate,<1 hour,Occasionally,3,3,3,2,3,3,2,2,2,3,2,2,2,2,3,2,2,2
+Female,25-34,Undergraduate,3-4 hours,Rarely,4,4,4,2,3,3,2,2,3,3,3,3,4,4,4,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Rarely,4,4,4,3,2,3,2,2,2,3,2,2,4,3,3,3,3,3
+Female,18-24,Undergraduate,>6 hours,Occasionally,3,4,4,2,3,3,3,2,2,3,3,2,3,2,2,3,3,3
+Male,35-44,Undergraduate,1-2 hours,Monthly,4,4,4,3,3,3,4,4,4,3,3,3,3,3,3,3,3,3
+Female,35-44,Diploma,1-2 hours,Weekly,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Undergraduate,5-6 hours,Occasionally,3,3,3,2,3,3,2,2,2,3,3,3,2,2,2,3,4,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,3,3,3,3,3,3,2,2,3,1,2,2,2,1,2,1,2,2
+Male,25-34,Postgraduate,3-4 hours,Monthly,4,4,4,2,2,3,3,3,3,4,4,3,4,4,4,4,4,4
+Male,18-24,Undergraduate,3-4 hours,Rarely,4,4,3,2,2,2,4,4,3,2,2,3,3,3,3,2,2,2
+Female,18-24,Diploma,3-4 hours,Rarely,3,3,3,2,2,2,3,3,2,3,3,2,3,3,3,3,3,2
+Female,18-24,Postgraduate,3-4 hours,Weekly,4,4,4,3,2,3,2,2,2,3,3,3,2,3,3,2,2,2
+Female,18-24,Undergraduate,3-4 hours,Monthly,3,4,4,3,2,2,2,3,2,3,3,3,3,3,3,3,3,3
+Female,25-34,High School,1-2 hours,Weekly,4,4,4,3,3,3,4,4,4,3,3,3,3,3,3,3,3,3
+Male,35-44,Diploma,3-4 hours,Monthly,4,4,4,3,3,3,2,2,3,3,3,3,2,3,3,3,2,2
+Female,45+,Undergraduate,3-4 hours,Rarely,3,3,3,3,2,2,3,2,3,3,4,3,3,3,2,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Monthly,4,3,3,2,2,2,2,3,2,3,3,3,3,3,3,2,3,3
+Male,25-34,Others,3-4 hours,Occasionally,4,4,4,3,3,2,3,2,2,3,3,3,3,2,2,2,2,2
+Female,18-24,Undergraduate,1-2 hours,Frequently,4,5,5,3,3,3,3,3,3,3,3,3,4,4,4,3,4,3
+Female,18-24,Others,>6 hours,Monthly,4,4,4,3,3,3,3,3,3,4,3,4,3,3,3,3,3,3
+Male,45+,Postgraduate,3-4 hours,Rarely,4,4,4,3,3,3,3,3,3,4,4,4,4,3,3,3,4,4
+Male,Below 18,High School,>6 hours,Weekly,4,4,4,3,4,3,3,3,4,3,3,4,4,4,4,3,3,3
+Male,18-24,Diploma,5-6 hours,Monthly,4,3,3,2,3,2,2,3,2,2,2,2,2,2,2,3,3,2
+Female,25-34,Undergraduate,>6 hours,Occasionally,4,4,4,3,3,3,2,2,2,3,4,4,3,4,4,3,3,2
+Female,18-24,Others,5-6 hours,Occasionally,3,3,3,1,2,1,2,2,2,2,2,2,2,2,2,2,3,3
+Female,35-44,Diploma,3-4 hours,Occasionally,4,4,4,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,1-2 hours,Occasionally,5,4,5,3,3,3,2,3,3,4,4,4,3,3,3,3,3,3
+Male,25-34,Undergraduate,3-4 hours,Rarely,4,5,4,4,3,3,3,3,3,4,4,4,4,4,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Weekly,3,3,3,2,3,2,3,3,3,3,2,2,2,2,2,2,2,2
+Female,25-34,Undergraduate,>6 hours,Rarely,4,4,4,3,3,2,3,3,3,3,3,3,4,4,4,3,3,3
+Female,25-34,Undergraduate,1-2 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,3,2,3,3,3,2
+Male,25-34,Postgraduate,5-6 hours,Occasionally,4,4,4,3,3,3,3,2,3,3,3,3,3,4,4,3,3,3
+Male,35-44,Postgraduate,1-2 hours,Occasionally,4,4,4,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Postgraduate,5-6 hours,Rarely,4,3,4,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,18-24,Postgraduate,3-4 hours,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,High School,3-4 hours,Monthly,4,4,4,3,3,3,3,3,2,3,3,3,3,3,3,3,4,3
+Male,18-24,Undergraduate,1-2 hours,Frequently,5,5,5,3,3,3,3,3,2,3,3,3,3,3,4,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Monthly,3,4,4,3,3,3,2,2,2,3,3,3,3,3,3,2,3,2
+Female,18-24,Undergraduate,3-4 hours,Occasionally,4,4,4,2,2,2,3,2,3,2,2,2,3,3,3,3,3,3
+Female,18-24,High School,3-4 hours,Rarely,3,3,3,3,2,3,2,2,2,2,3,2,3,3,3,3,2,2
+Male,18-24,Others,1-2 hours,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,3,2,2,2,3,3
+Female,18-24,Undergraduate,>6 hours,Weekly,4,4,4,3,3,3,2,3,2,2,3,3,4,4,4,4,3,4
+Male,18-24,Undergraduate,3-4 hours,Rarely,4,4,4,2,2,3,2,2,2,2,2,2,3,4,4,3,4,3
+Male,18-24,Diploma,3-4 hours,Monthly,4,4,4,3,3,3,2,2,1,4,4,3,4,3,3,3,3,3
+Male,25-34,Postgraduate,3-4 hours,Frequently,5,5,5,4,3,3,2,3,3,4,4,4,4,4,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Monthly,4,4,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3,2
+Male,18-24,Postgraduate,3-4 hours,Frequently,4,4,4,3,3,3,3,3,3,3,4,4,3,3,4,3,3,3
+Male,25-34,Others,1-2 hours,Weekly,4,5,5,4,4,4,2,2,3,3,3,4,4,5,4,4,4,4
+Male,Below 18,Undergraduate,3-4 hours,Weekly,4,4,3,3,3,3,2,3,3,3,3,3,4,3,3,2,2,2
+Female,18-24,Diploma,5-6 hours,Occasionally,4,4,4,3,2,3,2,3,2,2,3,3,3,3,3,2,2,2
+Male,18-24,Undergraduate,>6 hours,Rarely,4,4,4,2,2,2,3,2,2,3,3,3,3,2,3,3,3,3
+Female,18-24,High School,5-6 hours,Monthly,4,4,4,3,3,3,2,3,2,3,3,3,3,3,3,3,3,3
+Female,18-24,Postgraduate,1-2 hours,Monthly,3,3,4,2,2,2,2,3,2,2,2,3,3,2,2,2,3,3
+Female,18-24,Undergraduate,3-4 hours,Occasionally,5,5,4,3,3,3,2,2,2,4,4,3,3,4,4,4,4,3
+Female,25-34,Undergraduate,>6 hours,Monthly,3,3,3,2,2,3,2,2,2,2,2,3,2,2,2,2,2,2
+Female,18-24,Undergraduate,3-4 hours,Rarely,4,3,3,3,2,3,3,2,3,2,2,2,3,2,3,3,3,3
+Male,45+,Postgraduate,5-6 hours,Occasionally,4,4,3,3,3,3,2,2,2,3,4,3,3,3,3,3,3,3
+Female,18-24,Others,5-6 hours,Weekly,5,5,5,4,4,3,3,3,3,4,4,4,4,3,4,4,4,3
+Male,18-24,Undergraduate,<1 hour,Weekly,4,4,4,3,3,3,3,3,2,2,3,3,2,3,3,2,2,3
+Female,35-44,Postgraduate,3-4 hours,Monthly,4,4,5,3,3,3,3,4,3,3,3,4,3,4,3,4,3,3
+Female,18-24,Undergraduate,5-6 hours,Weekly,2,3,2,2,2,2,1,2,1,2,2,3,2,2,2,3,2,2
+Female,25-34,Undergraduate,>6 hours,Rarely,4,4,4,2,3,3,2,2,2,3,4,3,3,3,3,3,3,4
+Female,25-34,Postgraduate,1-2 hours,Monthly,4,4,4,3,3,3,2,2,2,2,2,3,3,3,2,3,3,3
+Female,35-44,Diploma,1-2 hours,Frequently,4,4,4,3,3,2,2,2,2,3,3,3,2,2,2,3,2,3
+Male,18-24,Undergraduate,>6 hours,Monthly,3,3,3,2,2,2,2,2,2,3,3,3,3,2,2,3,3,4
+Male,35-44,Undergraduate,5-6 hours,Frequently,3,3,3,2,2,2,3,3,3,2,3,3,3,3,2,2,2,2
+Male,18-24,Diploma,5-6 hours,Frequently,4,3,3,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Diploma,<1 hour,Monthly,2,3,2,1,1,2,2,2,2,1,1,1,2,2,2,1,1,1
+Female,25-34,Postgraduate,>6 hours,Occasionally,3,3,3,2,2,2,2,2,2,3,3,3,3,3,2,2,3,3
+Female,18-24,Diploma,>6 hours,Rarely,3,3,3,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2
+Male,18-24,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,3,4,4,3,3,3,3,3,3,3,3,3,3
+Female,Below 18,High School,5-6 hours,Rarely,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Male,25-34,Undergraduate,5-6 hours,Occasionally,4,4,4,3,3,3,3,2,3,3,3,3,3,3,4,3,3,3
+Female,18-24,Undergraduate,1-2 hours,Rarely,4,4,4,4,3,4,3,3,3,3,3,3,3,3,3,3,3,3
+Female,35-44,Undergraduate,>6 hours,Weekly,3,3,3,2,3,2,2,2,2,2,2,2,3,3,2,2,2,2
+Male,25-34,Postgraduate,>6 hours,Rarely,3,3,3,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2
+Female,25-34,Undergraduate,1-2 hours,Rarely,4,4,4,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2
+Female,18-24,Undergraduate,5-6 hours,Monthly,4,4,4,3,3,3,3,3,3,3,4,3,3,4,4,3,3,3
+Male,25-34,Undergraduate,5-6 hours,Frequently,4,4,4,2,3,3,3,3,3,2,2,2,3,3,3,3,3,2
+Male,18-24,Diploma,>6 hours,Weekly,4,4,4,2,2,3,3,3,3,3,2,2,3,3,3,3,3,3
+Female,35-44,High School,<1 hour,Monthly,5,5,5,4,4,4,3,4,3,4,4,4,4,3,3,3,4,4
+Female,35-44,Undergraduate,3-4 hours,Frequently,4,4,3,3,3,3,3,2,3,3,3,3,3,3,3,3,4,3
+Female,25-34,Postgraduate,5-6 hours,Frequently,4,3,4,2,2,3,3,3,3,3,3,3,3,3,3,2,2,2
+Female,18-24,Postgraduate,5-6 hours,Occasionally,4,5,4,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4
+Male,18-24,Undergraduate,1-2 hours,Occasionally,4,4,4,3,2,2,2,3,2,4,4,4,2,2,3,2,3,3
+Male,25-34,Undergraduate,>6 hours,Monthly,4,4,4,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3
+Male,25-34,Undergraduate,5-6 hours,Occasionally,3,2,3,2,2,2,1,1,1,2,2,2,2,3,2,2,2,2
+Male,25-34,High School,3-4 hours,Frequently,4,4,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Others,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,4,3,3,3,3,3
+Female,25-34,Undergraduate,>6 hours,Frequently,3,3,3,2,2,2,2,2,2,2,3,2,3,3,3,2,2,2
+Male,25-34,Undergraduate,1-2 hours,Occasionally,4,4,4,3,3,2,3,3,2,3,3,3,4,4,3,3,3,3
+Male,25-34,Undergraduate,5-6 hours,Rarely,4,4,4,3,4,3,3,3,2,4,4,3,3,3,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Rarely,4,4,4,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3
+Female,18-24,Others,3-4 hours,Frequently,3,3,3,2,2,2,2,2,2,3,3,3,2,3,3,2,2,3
+Female,35-44,Diploma,3-4 hours,Monthly,3,3,3,3,3,3,2,2,2,3,2,2,2,3,3,3,3,3
+Female,35-44,Postgraduate,>6 hours,Occasionally,3,3,3,2,2,2,3,2,2,2,2,2,2,2,2,2,3,3
+Male,45+,High School,3-4 hours,Monthly,3,3,3,2,2,2,3,2,3,2,2,2,2,3,2,2,2,2
+Male,18-24,Undergraduate,3-4 hours,Monthly,4,4,4,3,3,3,3,2,2,3,4,3,3,3,4,4,3,4
+Male,18-24,Diploma,3-4 hours,Occasionally,3,4,4,3,3,3,3,3,3,2,2,3,3,4,4,3,3,3
+Female,Below 18,Diploma,3-4 hours,Rarely,3,4,4,3,3,3,2,2,2,3,3,3,3,3,3,2,3,3
+Male,35-44,Diploma,3-4 hours,Rarely,2,2,2,2,2,2,2,3,2,2,3,2,2,2,2,2,2,2
+Male,35-44,Postgraduate,5-6 hours,Weekly,3,3,3,2,2,2,1,1,2,2,2,1,2,2,2,1,2,1
+Male,18-24,Undergraduate,3-4 hours,Occasionally,3,4,4,2,2,2,2,2,3,3,4,3,3,4,3,3,3,3
+Male,18-24,Diploma,5-6 hours,Rarely,3,3,3,2,2,2,2,2,2,2,2,3,2,2,2,2,2,2
+Male,Below 18,High School,<1 hour,Occasionally,3,4,3,2,3,2,3,3,3,2,2,2,3,3,2,2,3,2
+Male,18-24,Undergraduate,3-4 hours,Frequently,4,4,4,2,3,3,3,3,3,3,3,2,3,2,3,3,2,3
+Female,45+,Undergraduate,1-2 hours,Weekly,5,5,5,4,3,3,4,4,4,4,4,4,5,5,5,4,4,4
+Male,Below 18,Undergraduate,3-4 hours,Monthly,3,3,4,3,2,3,2,2,1,2,2,2,2,2,2,2,2,3
+Male,35-44,Undergraduate,3-4 hours,Frequently,5,5,4,3,3,3,3,3,3,3,3,3,3,3,4,3,4,3
+Male,35-44,Postgraduate,>6 hours,Frequently,5,4,4,4,3,3,3,3,3,2,2,3,4,4,4,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Weekly,3,4,4,3,2,2,3,3,2,2,3,2,3,3,2,3,3,3
+Female,45+,Postgraduate,>6 hours,Monthly,3,3,4,2,2,2,2,2,2,2,3,2,3,3,3,3,2,3
+Male,25-34,High School,>6 hours,Frequently,4,4,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,5-6 hours,Monthly,3,3,3,3,2,3,2,2,3,2,2,2,3,3,3,3,2,2
+Female,25-34,Undergraduate,1-2 hours,Frequently,3,3,3,3,3,3,1,1,1,3,2,3,3,3,3,2,2,3
+Female,25-34,Undergraduate,3-4 hours,Rarely,4,3,4,3,2,2,2,2,3,3,3,2,4,4,3,2,3,2
+Female,35-44,Undergraduate,5-6 hours,Rarely,4,4,5,3,3,2,4,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Diploma,3-4 hours,Weekly,3,3,3,2,2,2,2,2,2,2,1,2,3,2,2,2,2,2
+Male,Below 18,Diploma,1-2 hours,Monthly,3,3,4,2,2,2,3,2,2,3,3,3,3,3,3,2,2,2
+Male,25-34,Others,5-6 hours,Rarely,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Diploma,3-4 hours,Monthly,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,2,2,3
+Male,25-34,Undergraduate,<1 hour,Occasionally,3,3,3,3,3,3,2,1,2,3,3,3,3,3,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Monthly,3,3,3,1,2,2,2,2,1,3,3,3,2,2,2,2,2,2
+Male,18-24,Postgraduate,3-4 hours,Monthly,3,4,4,3,2,3,2,3,3,2,2,2,3,3,3,2,2,2
+Male,25-34,Diploma,3-4 hours,Weekly,3,3,3,2,2,2,2,2,2,3,3,3,2,3,3,2,2,2
+Male,18-24,High School,1-2 hours,Weekly,4,4,4,3,3,3,2,3,2,3,3,3,3,3,4,3,3,3
+Female,18-24,Diploma,5-6 hours,Occasionally,4,4,4,3,2,3,3,3,3,3,2,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,>6 hours,Monthly,4,3,4,3,3,2,3,2,2,3,3,4,3,3,3,2,2,3
+Female,25-34,Others,5-6 hours,Monthly,3,3,3,3,3,3,2,2,1,3,3,3,2,2,2,2,2,2
+Male,18-24,Undergraduate,1-2 hours,Weekly,3,3,3,3,3,3,3,2,3,2,3,2,3,3,3,3,3,3
+Male,25-34,Undergraduate,<1 hour,Occasionally,3,3,3,3,3,3,1,2,2,3,3,3,3,3,3,3,3,4
+Male,18-24,Diploma,1-2 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,5-6 hours,Monthly,3,3,3,2,2,3,2,2,2,2,2,2,2,2,3,2,2,2
+Female,25-34,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,4,4,4,3,4,4
+Female,25-34,Undergraduate,5-6 hours,Rarely,4,4,4,3,2,3,2,3,3,4,3,4,3,3,3,3,3,3
+Female,35-44,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,3,2,3,2,3,3,2,3,3,3,2,2
+Male,18-24,Diploma,>6 hours,Rarely,3,4,4,2,3,3,3,3,3,3,2,2,3,2,3,3,2,3
+Male,35-44,Diploma,3-4 hours,Weekly,4,4,3,2,2,2,2,2,2,3,2,3,2,2,2,3,2,2
+Female,Below 18,Undergraduate,5-6 hours,Rarely,4,4,4,3,3,3,3,3,3,3,3,3,4,3,3,3,3,3
+Male,18-24,Postgraduate,5-6 hours,Rarely,5,4,4,4,3,3,3,4,3,3,4,4,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Weekly,2,2,3,1,1,2,1,1,1,1,2,2,2,2,2,3,2,2
+Male,18-24,Postgraduate,3-4 hours,Monthly,4,4,3,3,3,2,2,2,2,2,3,3,4,4,3,4,3,3
+Male,18-24,Diploma,1-2 hours,Rarely,4,4,4,3,4,4,2,3,2,2,3,2,3,3,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,4,3,3,3,3,3,3,3,4,3,3
+Female,25-34,High School,3-4 hours,Weekly,4,4,4,3,3,3,3,2,3,3,3,4,3,3,3,3,3,3
+Female,25-34,Others,>6 hours,Rarely,5,5,5,4,4,3,3,3,3,3,3,4,4,4,4,4,4,4
+Male,25-34,Undergraduate,3-4 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Others,>6 hours,Rarely,2,2,2,2,2,2,1,1,1,2,2,2,1,1,1,2,2,2
+Female,25-34,Undergraduate,5-6 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3
+Female,25-34,Postgraduate,>6 hours,Rarely,2,2,2,1,2,1,1,2,2,2,2,1,2,2,2,2,2,2
+Male,25-34,Undergraduate,1-2 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,3,2,3,3,3,2,3,3
+Male,25-34,Postgraduate,3-4 hours,Rarely,5,5,5,4,3,4,3,3,3,3,3,4,4,4,4,4,4,4
+Female,25-34,High School,<1 hour,Rarely,3,3,3,2,2,2,2,3,3,3,2,2,3,3,3,2,2,2
+Male,25-34,High School,>6 hours,Rarely,3,3,4,3,2,2,2,2,2,3,3,3,3,3,3,3,3,3
+Female,18-24,Diploma,5-6 hours,Monthly,3,4,4,3,3,2,2,2,2,2,3,3,2,3,3,3,3,3
+Male,25-34,High School,3-4 hours,Rarely,5,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+Male,25-34,Others,1-2 hours,Weekly,4,3,4,2,2,2,2,2,2,3,3,3,3,3,3,3,2,3
+Female,25-34,Undergraduate,3-4 hours,Monthly,4,4,5,3,3,3,2,3,3,3,3,3,3,3,3,3,3,4
+Female,18-24,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Diploma,3-4 hours,Occasionally,4,3,3,3,3,3,2,3,2,3,2,3,2,3,2,2,3,2
+Male,45+,Undergraduate,5-6 hours,Rarely,3,3,3,2,2,2,2,2,3,3,3,3,3,3,2,3,3,2
+Male,25-34,Undergraduate,5-6 hours,Monthly,3,3,3,3,3,3,3,2,2,2,2,2,3,2,3,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,4,4,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3
+Male,25-34,Undergraduate,3-4 hours,Weekly,3,3,3,2,2,2,1,1,1,2,2,2,2,2,2,2,2,2
+Female,25-34,Postgraduate,>6 hours,Occasionally,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,2,2
+Female,18-24,Undergraduate,5-6 hours,Frequently,3,3,3,1,2,2,2,2,2,2,2,2,3,3,3,3,3,2
+Female,18-24,Diploma,1-2 hours,Frequently,3,4,3,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3
+Male,25-34,Diploma,1-2 hours,Weekly,3,3,3,2,2,2,2,2,2,2,2,2,3,2,2,2,3,2
+Female,Below 18,Diploma,1-2 hours,Monthly,4,4,4,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Diploma,1-2 hours,Occasionally,3,3,3,3,3,2,2,2,1,3,3,3,2,2,2,2,2,2
+Male,35-44,Diploma,1-2 hours,Rarely,5,4,5,4,4,4,3,4,3,3,3,3,4,4,4,4,3,4
+Male,25-34,Undergraduate,1-2 hours,Occasionally,3,3,3,3,3,3,2,2,2,3,2,2,3,2,3,3,3,2
+Female,18-24,Undergraduate,3-4 hours,Occasionally,4,4,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,High School,3-4 hours,Weekly,4,4,4,3,3,3,3,3,4,3,2,3,4,4,4,3,4,3
+Male,18-24,Postgraduate,>6 hours,Monthly,5,5,5,4,4,4,4,4,4,4,4,3,4,4,4,3,4,4
+Female,18-24,Diploma,5-6 hours,Weekly,4,4,4,3,3,3,3,3,3,3,4,3,3,3,3,3,3,2
+Female,45+,Undergraduate,5-6 hours,Rarely,4,4,4,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Undergraduate,5-6 hours,Occasionally,4,4,4,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,5-6 hours,Occasionally,4,4,4,3,3,3,2,2,2,3,2,2,3,4,3,3,3,2
+Male,25-34,Postgraduate,5-6 hours,Frequently,3,4,4,3,2,2,3,3,3,3,3,3,2,2,2,2,2,2
+Male,18-24,Undergraduate,>6 hours,Frequently,4,4,4,3,3,3,3,4,4,4,4,4,3,3,3,3,3,3
+Male,18-24,High School,3-4 hours,Monthly,3,3,3,3,3,3,3,3,3,3,3,3,2,3,2,2,2,2
+Female,25-34,Postgraduate,<1 hour,Occasionally,4,3,4,3,3,3,2,2,2,2,3,2,3,3,3,3,2,2
+Male,Below 18,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,2,3,2,2,3,2,2,2,2,2,1,1
+Female,18-24,Diploma,1-2 hours,Occasionally,2,3,3,2,2,2,2,2,1,2,1,2,2,3,2,3,2,3
+Male,25-34,Undergraduate,5-6 hours,Occasionally,4,4,4,3,4,3,3,3,4,3,3,3,4,3,4,4,4,4
+Male,25-34,Undergraduate,5-6 hours,Occasionally,4,3,4,2,2,2,2,2,2,3,2,3,2,2,3,3,3,3
+Female,35-44,Postgraduate,>6 hours,Occasionally,3,4,4,3,2,2,3,2,3,3,3,3,3,3,3,3,3,2
+Male,18-24,Undergraduate,>6 hours,Monthly,4,4,4,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,45+,Undergraduate,<1 hour,Occasionally,3,4,3,3,3,2,3,2,2,3,2,2,2,2,2,2,2,2
+Male,25-34,Diploma,<1 hour,Occasionally,4,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3
+Male,18-24,High School,5-6 hours,Rarely,4,4,3,2,2,2,3,3,2,3,3,3,2,3,3,3,3,3
+Male,Below 18,Undergraduate,3-4 hours,Occasionally,3,3,4,2,3,2,2,2,2,2,2,2,3,2,3,3,3,2
+Female,Below 18,Postgraduate,3-4 hours,Weekly,3,3,3,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3
+Male,25-34,Others,>6 hours,Rarely,4,5,5,4,4,4,4,3,4,3,3,3,3,3,3,3,3,3
+Male,35-44,Postgraduate,3-4 hours,Occasionally,5,5,5,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4
+Male,18-24,Undergraduate,1-2 hours,Occasionally,3,4,4,2,2,2,3,3,2,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Frequently,3,4,3,3,3,3,2,2,2,3,3,3,3,3,3,2,2,2
+Female,18-24,Undergraduate,5-6 hours,Occasionally,3,3,3,2,3,3,3,3,3,3,3,3,2,2,3,2,2,2
+Male,18-24,Diploma,5-6 hours,Frequently,4,3,4,2,3,3,3,3,2,4,4,3,2,2,3,3,3,2
+Female,35-44,Undergraduate,>6 hours,Weekly,4,5,4,2,3,2,3,3,3,3,3,3,3,3,3,3,3,2
+Male,Below 18,Postgraduate,3-4 hours,Weekly,4,4,4,3,3,3,2,2,3,4,4,3,4,3,4,4,4,4
+Female,18-24,Diploma,>6 hours,Weekly,3,3,3,2,2,2,2,3,2,2,2,2,3,2,2,3,2,2
+Female,18-24,Undergraduate,3-4 hours,Rarely,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3
+Male,45+,Undergraduate,3-4 hours,Weekly,5,5,5,4,4,5,3,4,4,4,4,4,4,4,5,4,4,4
+Female,35-44,Diploma,>6 hours,Weekly,3,3,3,3,2,2,2,2,2,2,2,2,1,2,2,2,2,2
+Female,18-24,Diploma,>6 hours,Occasionally,4,4,4,3,3,3,3,3,3,4,3,4,3,3,3,3,3,3
+Female,18-24,High School,>6 hours,Frequently,3,3,3,1,2,2,2,2,2,2,2,2,2,1,2,2,2,2
+Female,18-24,Undergraduate,5-6 hours,Weekly,4,4,4,3,2,3,2,2,2,3,3,3,3,4,4,3,4,4
+Male,18-24,Postgraduate,>6 hours,Monthly,5,5,5,4,3,4,4,4,3,3,3,3,4,4,4,4,4,3
+Female,Below 18,Diploma,3-4 hours,Rarely,4,4,4,3,3,3,3,3,3,4,4,4,4,4,4,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Occasionally,5,5,5,4,4,4,4,3,3,4,4,4,4,3,4,3,3,4
+Female,Below 18,High School,>6 hours,Weekly,3,4,4,3,2,2,3,3,2,2,2,2,2,3,3,3,3,3
+Female,25-34,Postgraduate,>6 hours,Occasionally,5,5,4,3,3,3,3,3,3,4,3,3,4,4,3,4,4,4
+Male,Below 18,Postgraduate,<1 hour,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,4,3,4,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,3,3,3,3,3,3,2,2,2,2,2,2
+Female,25-34,High School,5-6 hours,Monthly,5,4,5,3,3,4,3,3,2,3,3,4,3,3,3,4,4,4
+Male,18-24,Undergraduate,3-4 hours,Monthly,4,4,4,3,3,3,2,3,3,3,3,3,2,3,2,3,2,2
+Female,25-34,Undergraduate,3-4 hours,Occasionally,4,3,3,3,3,3,3,3,3,3,2,3,3,3,3,2,3,3
+Male,18-24,Undergraduate,3-4 hours,Monthly,4,4,3,3,3,3,3,3,2,3,3,3,3,3,3,2,2,3
+Male,45+,Postgraduate,>6 hours,Weekly,4,4,4,3,4,3,3,3,3,3,3,3,4,3,3,3,3,3
+Female,18-24,High School,1-2 hours,Weekly,4,4,4,3,3,3,2,2,3,3,3,3,2,2,2,2,3,3
+Male,18-24,Diploma,3-4 hours,Monthly,5,4,4,4,4,3,2,3,3,3,3,3,4,4,4,3,3,4
+Male,18-24,Others,<1 hour,Occasionally,3,3,3,2,2,2,2,2,2,3,3,3,2,3,2,2,2,2
+Female,25-34,Postgraduate,5-6 hours,Rarely,3,3,3,1,1,1,2,2,2,2,2,2,1,2,2,2,2,2
+Female,35-44,Postgraduate,<1 hour,Rarely,4,4,4,3,3,3,3,3,3,4,3,4,4,4,4,4,4,5
+Male,18-24,Others,3-4 hours,Weekly,4,5,4,2,3,3,3,3,3,3,4,4,4,3,4,3,3,3
+Male,Below 18,Undergraduate,1-2 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,25-34,Undergraduate,3-4 hours,Frequently,3,3,3,3,2,3,2,2,2,2,2,2,2,2,2,2,3,2
+Female,25-34,Diploma,>6 hours,Weekly,5,5,5,3,3,3,3,3,3,4,4,4,3,3,3,3,3,3
+Male,25-34,High School,>6 hours,Frequently,4,3,4,2,2,2,3,2,3,3,3,3,2,3,2,3,2,2
+Female,25-34,Undergraduate,1-2 hours,Weekly,3,3,3,2,2,3,2,3,2,2,3,3,3,3,3,3,3,3
+Female,Below 18,Diploma,5-6 hours,Weekly,4,4,4,3,3,3,2,2,2,3,3,3,3,3,3,3,2,3
+Female,18-24,Diploma,5-6 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3
+Male,18-24,Diploma,3-4 hours,Rarely,2,2,2,2,2,1,2,2,1,2,2,2,2,2,2,2,1,2
+Female,25-34,Undergraduate,5-6 hours,Weekly,4,4,4,2,3,2,3,3,3,4,4,4,3,3,3,3,3,3
+Female,45+,Diploma,5-6 hours,Rarely,3,3,4,2,3,3,3,3,3,3,3,3,2,2,3,3,3,2
+Female,18-24,Others,1-2 hours,Rarely,4,4,4,3,4,4,2,2,3,4,3,4,4,4,4,4,4,4
+Female,18-24,Undergraduate,3-4 hours,Weekly,5,4,4,3,3,3,3,3,2,3,3,3,4,4,4,4,4,4
+Male,Below 18,Postgraduate,5-6 hours,Frequently,4,4,3,3,2,2,2,2,2,3,2,2,3,3,3,3,3,3
+Female,18-24,Others,3-4 hours,Occasionally,4,4,4,3,3,4,2,3,3,3,3,3,3,4,3,4,3,3
+Male,35-44,Diploma,3-4 hours,Occasionally,5,4,4,3,3,3,3,4,3,4,4,3,4,4,4,3,4,4
+Female,35-44,Postgraduate,3-4 hours,Occasionally,3,3,3,2,2,2,2,3,2,3,3,3,3,3,3,3,2,2
+Male,18-24,Postgraduate,3-4 hours,Occasionally,4,4,4,2,3,2,2,3,3,2,2,2,3,3,3,3,3,3
+Male,18-24,Postgraduate,3-4 hours,Weekly,3,3,3,2,2,2,2,2,2,3,3,3,2,2,2,2,2,2
+Male,25-34,High School,>6 hours,Occasionally,3,3,3,3,3,3,2,2,2,3,3,3,3,3,2,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Rarely,3,4,3,2,3,2,3,2,3,3,3,3,2,2,3,2,2,2
+Female,45+,Postgraduate,3-4 hours,Weekly,3,4,3,2,3,2,2,2,2,2,2,3,2,2,2,2,2,2
+Female,25-34,Postgraduate,>6 hours,Rarely,4,4,4,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,25-34,Postgraduate,5-6 hours,Frequently,5,5,5,4,3,4,3,3,3,3,4,4,3,3,4,4,3,3
+Male,25-34,Postgraduate,<1 hour,Weekly,3,3,3,3,2,2,2,2,2,3,3,3,3,2,3,3,3,2
+Male,25-34,Diploma,3-4 hours,Monthly,3,3,4,2,2,2,3,2,2,3,3,3,3,3,3,2,3,2
+Male,35-44,Undergraduate,3-4 hours,Weekly,4,4,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3
+Female,18-24,High School,1-2 hours,Weekly,3,3,3,2,2,2,2,2,3,2,2,2,3,3,3,2,2,2
+Male,18-24,Undergraduate,>6 hours,Weekly,4,3,3,2,2,1,3,2,2,3,3,3,2,2,3,2,2,3
+Male,Below 18,High School,3-4 hours,Weekly,4,4,4,2,3,2,3,3,3,3,3,3,3,3,3,2,3,2
+Male,18-24,Undergraduate,1-2 hours,Rarely,4,4,4,3,2,2,2,2,2,3,3,3,3,4,3,3,3,3
+Male,35-44,Postgraduate,>6 hours,Weekly,3,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3
+Male,18-24,Undergraduate,5-6 hours,Frequently,3,2,3,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Female,35-44,Undergraduate,3-4 hours,Monthly,3,3,3,3,3,3,2,3,2,2,2,2,3,3,3,3,3,3
+Female,18-24,High School,>6 hours,Monthly,3,3,3,1,2,1,2,2,2,3,3,3,2,2,2,2,2,2
+Male,45+,Postgraduate,>6 hours,Weekly,4,4,4,3,3,3,3,3,2,4,4,4,2,3,3,3,3,3
+Female,25-34,Postgraduate,1-2 hours,Weekly,4,4,4,2,3,2,3,2,3,3,3,3,3,4,4,4,3,3
+Male,25-34,Undergraduate,1-2 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,3,2,2
+Female,18-24,Diploma,3-4 hours,Frequently,4,4,4,3,3,3,3,3,3,4,3,3,3,3,3,3,3,3
+Male,25-34,Postgraduate,3-4 hours,Weekly,4,4,4,3,3,3,3,3,3,4,4,4,3,3,3,3,3,3
+Male,Below 18,Undergraduate,5-6 hours,Occasionally,4,4,4,3,2,3,3,3,3,3,3,3,3,3,3,4,3,4
+Male,25-34,Undergraduate,>6 hours,Weekly,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3
+Male,45+,Undergraduate,5-6 hours,Occasionally,4,4,4,2,2,2,2,3,2,2,2,2,3,2,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,4,3,3,3,3,3,3,3,3,3,3,3,3
+Male,25-34,Others,3-4 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Undergraduate,>6 hours,Occasionally,3,3,3,2,2,2,3,3,3,2,2,2,2,2,2,2,2,2
+Male,18-24,Others,3-4 hours,Weekly,4,4,3,3,3,3,2,3,2,3,3,3,3,3,3,3,3,3
+Male,25-34,Diploma,5-6 hours,Rarely,5,4,4,4,3,3,3,3,3,3,4,3,3,2,3,3,2,2
+Female,35-44,High School,5-6 hours,Occasionally,4,4,4,3,3,3,3,2,3,2,3,2,4,3,3,3,3,4
+Female,18-24,High School,3-4 hours,Monthly,4,4,4,2,3,3,3,3,3,3,3,2,3,3,4,3,3,3
+Female,25-34,Diploma,1-2 hours,Occasionally,4,3,4,2,2,2,3,3,3,3,3,3,3,3,2,2,2,2
+Male,25-34,Postgraduate,3-4 hours,Frequently,4,4,4,3,3,2,3,3,3,3,3,3,4,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Frequently,3,3,3,3,3,2,2,2,2,2,3,2,3,3,3,1,1,2
+Male,35-44,Undergraduate,1-2 hours,Occasionally,3,3,3,3,3,3,2,3,3,2,2,2,3,3,2,2,2,3
+Female,35-44,Diploma,3-4 hours,Occasionally,5,4,5,3,3,3,3,4,3,3,3,3,4,3,4,3,3,3
+Male,18-24,Others,>6 hours,Monthly,5,5,5,3,4,3,4,4,3,4,4,4,5,4,4,4,4,4
+Female,18-24,Others,1-2 hours,Monthly,4,3,4,3,3,3,3,2,2,3,3,3,2,3,2,3,3,3
+Male,25-34,Postgraduate,3-4 hours,Frequently,4,4,4,3,2,2,2,2,2,3,3,3,3,3,3,2,3,3
+Male,18-24,Diploma,5-6 hours,Weekly,4,4,4,2,2,2,2,2,2,3,2,3,3,3,2,3,3,2
+Male,35-44,Others,5-6 hours,Rarely,4,4,4,3,3,3,2,3,2,3,3,4,3,3,3,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Frequently,4,4,5,3,3,3,4,4,4,4,3,3,4,3,4,4,4,4
+Female,35-44,Postgraduate,5-6 hours,Rarely,4,4,4,3,3,2,3,3,3,3,3,3,3,4,4,3,3,3
+Female,18-24,Others,>6 hours,Weekly,3,3,3,2,3,3,3,3,3,2,2,3,3,4,3,2,2,2
+Male,18-24,Postgraduate,3-4 hours,Weekly,2,3,2,2,3,2,1,1,1,2,1,2,2,2,2,2,1,1
+Male,25-34,Postgraduate,5-6 hours,Occasionally,5,5,5,4,3,3,3,4,4,4,4,4,4,3,4,4,4,4
+Male,18-24,Undergraduate,5-6 hours,Occasionally,3,3,4,3,2,2,3,2,3,2,3,2,3,3,3,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,3,2,3,3,2,2,2,1,1,2,2,2,2,3,2,2,2,2
+Female,18-24,Undergraduate,5-6 hours,Weekly,4,3,4,3,3,3,3,3,3,3,3,3,3,3,3,4,3,3
+Female,18-24,Undergraduate,3-4 hours,Frequently,4,3,4,3,2,3,2,2,2,2,2,2,3,3,3,3,3,3
+Female,25-34,Postgraduate,3-4 hours,Monthly,4,4,4,3,2,3,3,3,3,4,4,4,4,3,4,3,3,3
+Female,45+,Diploma,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,2,3,3,3,4,3,3,3,3
+Male,18-24,Undergraduate,1-2 hours,Weekly,3,3,3,2,2,2,1,1,2,3,3,2,3,3,2,3,2,2
+Female,18-24,Postgraduate,5-6 hours,Occasionally,2,3,3,3,2,2,2,2,2,2,2,1,3,3,3,3,3,3
+Female,25-34,Undergraduate,>6 hours,Occasionally,4,4,4,2,2,2,2,2,2,3,3,3,4,3,3,3,3,3
+Male,45+,Undergraduate,3-4 hours,Monthly,3,3,2,2,2,2,2,2,2,2,3,2,2,3,2,3,2,2
+Male,35-44,Undergraduate,>6 hours,Frequently,4,4,4,3,3,3,2,2,3,2,3,3,3,3,3,2,3,3
+Male,25-34,Undergraduate,3-4 hours,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,4,3,4
+Female,45+,Postgraduate,>6 hours,Monthly,4,4,4,3,3,3,3,3,3,4,4,4,3,3,3,3,3,3
+Female,25-34,Diploma,3-4 hours,Frequently,3,4,4,2,2,2,2,2,2,2,2,2,2,3,2,3,3,3
+Female,Below 18,Postgraduate,>6 hours,Rarely,3,3,2,3,3,2,3,2,3,2,2,2,2,2,2,2,2,1
+Female,35-44,Postgraduate,>6 hours,Frequently,3,3,4,3,3,3,3,3,3,3,3,2,3,3,3,3,3,2
+Female,18-24,High School,>6 hours,Rarely,4,4,4,3,3,3,2,2,2,3,3,3,3,3,3,2,3,3
+Female,Below 18,High School,>6 hours,Monthly,4,5,5,3,4,3,3,3,3,4,3,4,4,3,3,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,3,3,3,2,2,3
+Male,35-44,Diploma,5-6 hours,Frequently,4,4,4,3,3,3,3,3,3,3,3,3,2,3,3,2,2,2
+Male,18-24,Undergraduate,>6 hours,Weekly,4,4,4,3,3,2,4,3,3,3,4,3,3,4,3,3,3,3
+Male,18-24,Undergraduate,3-4 hours,Frequently,5,4,4,3,3,4,3,3,3,3,4,4,2,2,2,2,2,2
+Male,18-24,Diploma,<1 hour,Weekly,4,4,4,2,2,3,3,3,3,3,3,3,4,4,3,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Occasionally,4,4,3,2,2,2,3,2,3,3,3,3,3,3,3,2,2,2
+Female,25-34,High School,5-6 hours,Monthly,4,4,4,3,3,3,4,3,4,3,3,3,3,3,3,3,3,3
+Female,25-34,Postgraduate,3-4 hours,Monthly,4,4,4,3,3,3,4,4,4,3,3,4,4,4,4,4,3,4
+Male,18-24,Others,3-4 hours,Occasionally,3,3,3,2,2,2,3,3,2,3,2,2,2,2,2,2,2,3
+Female,18-24,Undergraduate,1-2 hours,Monthly,3,2,2,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2
+Female,18-24,Postgraduate,5-6 hours,Weekly,4,4,4,4,4,4,2,2,3,4,4,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Occasionally,4,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3
+Male,35-44,Postgraduate,5-6 hours,Occasionally,4,4,4,3,3,3,3,3,3,2,2,2,3,3,3,3,3,3
+Female,25-34,Others,3-4 hours,Frequently,4,4,4,3,3,3,3,4,4,4,3,3,3,3,3,4,3,3
+Female,18-24,Postgraduate,>6 hours,Weekly,4,4,4,3,3,3,3,3,3,3,2,3,3,3,4,3,3,3
+Male,45+,Undergraduate,1-2 hours,Occasionally,4,5,5,4,4,3,3,3,3,3,3,3,3,4,3,3,3,3
+Male,18-24,Diploma,1-2 hours,Rarely,4,4,4,3,3,3,3,3,3,4,4,4,3,3,3,4,4,4
+Male,35-44,Undergraduate,3-4 hours,Occasionally,3,4,4,2,2,2,2,2,2,3,3,3,3,3,3,3,2,3
+Female,18-24,High School,>6 hours,Occasionally,3,4,3,3,3,3,3,4,4,3,3,2,3,3,3,3,3,3
+Female,45+,Undergraduate,3-4 hours,Monthly,2,3,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2
+Male,18-24,High School,5-6 hours,Monthly,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Diploma,5-6 hours,Rarely,4,4,3,2,2,2,2,2,2,3,3,3,3,2,2,3,3,3
+Male,Below 18,Others,>6 hours,Monthly,3,4,4,3,3,3,3,3,3,3,3,3,3,2,3,2,3,3
+Male,35-44,Postgraduate,5-6 hours,Monthly,4,4,4,4,4,3,2,2,2,3,3,3,3,3,3,2,2,2
+Male,18-24,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Male,25-34,Diploma,<1 hour,Monthly,4,4,4,3,3,3,3,3,3,4,4,4,3,4,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Rarely,5,5,5,3,3,3,4,3,4,4,4,4,4,3,4,3,3,3
+Female,45+,High School,3-4 hours,Occasionally,5,5,5,4,4,4,4,3,3,4,3,4,4,3,3,3,3,4
+Male,25-34,Undergraduate,5-6 hours,Weekly,4,4,4,2,3,2,3,3,3,3,3,2,3,3,3,3,4,3
+Male,18-24,Undergraduate,3-4 hours,Occasionally,3,3,3,2,2,2,3,3,3,2,2,2,2,3,2,2,2,2
+Female,Below 18,Postgraduate,5-6 hours,Weekly,4,4,4,3,3,3,4,3,3,3,3,3,4,4,4,4,4,4
+Female,18-24,High School,1-2 hours,Occasionally,3,3,3,3,3,3,2,2,3,2,3,2,3,3,3,2,3,3
+Male,25-34,Undergraduate,1-2 hours,Monthly,4,4,4,2,3,3,2,2,3,3,3,3,3,3,3,3,3,3
+Female,18-24,Others,5-6 hours,Frequently,3,3,3,3,3,3,1,2,1,2,2,3,3,2,2,3,2,3
+Female,25-34,Others,3-4 hours,Rarely,5,5,4,4,4,4,3,3,4,3,3,4,3,4,4,4,3,4
+Male,25-34,Undergraduate,3-4 hours,Frequently,5,5,5,3,3,3,4,4,3,3,4,4,4,4,4,4,4,4
+Female,Below 18,Undergraduate,3-4 hours,Monthly,4,4,4,2,2,3,2,2,3,3,3,3,3,3,3,3,3,3
+Female,Below 18,Undergraduate,3-4 hours,Monthly,4,3,4,3,3,3,2,2,2,2,3,3,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Rarely,4,4,4,3,3,3,3,3,3,2,2,2,3,3,3,3,3,3
+Female,25-34,Undergraduate,5-6 hours,Weekly,3,3,3,2,2,2,2,2,2,2,3,3,2,2,3,2,2,2
+Male,18-24,Undergraduate,5-6 hours,Frequently,3,2,3,3,3,2,2,2,2,2,2,2,3,2,2,1,2,1
+Male,18-24,Diploma,3-4 hours,Monthly,4,4,4,3,3,3,3,3,3,3,4,3,3,3,3,3,3,4
+Male,25-34,Postgraduate,1-2 hours,Monthly,5,4,4,4,4,4,4,3,3,4,4,4,4,3,4,3,3,3
+Female,18-24,Undergraduate,3-4 hours,Rarely,3,3,4,3,3,3,2,2,1,3,2,3,2,3,3,3,3,2
+Female,18-24,Undergraduate,5-6 hours,Weekly,3,3,3,2,1,1,2,2,2,2,2,2,2,2,2,2,3,2
+Female,18-24,High School,5-6 hours,Weekly,3,4,4,2,3,3,2,3,3,3,3,3,3,4,3,3,3,3
+Male,25-34,Undergraduate,>6 hours,Weekly,3,4,4,2,1,1,3,2,3,2,3,3,3,3,3,2,2,3
+Female,45+,Undergraduate,>6 hours,Monthly,5,5,5,3,3,3,3,3,3,4,4,4,4,4,4,5,5,4
+Female,35-44,High School,3-4 hours,Weekly,4,3,3,2,3,3,2,3,2,2,2,2,3,3,3,3,2,3
+Female,25-34,High School,<1 hour,Monthly,3,3,3,2,3,3,3,3,3,3,2,2,3,2,2,2,2,3
+Male,25-34,Postgraduate,3-4 hours,Monthly,4,4,4,3,3,3,2,2,2,3,3,3,4,4,4,3,3,3
+Male,25-34,Undergraduate,>6 hours,Occasionally,4,4,4,3,3,3,2,2,2,2,2,3,3,3,3,3,3,3
+Male,18-24,Postgraduate,1-2 hours,Rarely,3,3,3,2,2,2,3,2,2,3,3,3,2,2,3,2,2,3
+Female,18-24,Undergraduate,3-4 hours,Monthly,3,3,3,2,2,2,3,2,2,2,2,2,3,4,3,3,3,3
+Female,25-34,Others,5-6 hours,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,2,3
+Female,18-24,Undergraduate,3-4 hours,Frequently,4,4,4,3,3,3,3,3,2,4,3,4,3,3,3,2,2,2
+Male,18-24,Diploma,>6 hours,Rarely,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,4,3
+Female,25-34,Diploma,>6 hours,Occasionally,4,3,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3,3
+Female,18-24,Undergraduate,>6 hours,Occasionally,4,4,4,3,3,3,3,3,3,4,4,4,4,4,4,3,3,3
+Male,18-24,Diploma,5-6 hours,Weekly,3,3,3,2,2,2,2,3,2,3,3,3,2,2,2,2,2,2
+Male,18-24,Undergraduate,1-2 hours,Monthly,5,5,5,2,3,3,3,4,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Postgraduate,<1 hour,Rarely,2,3,2,2,2,2,1,1,1,1,1,1,2,2,2,2,2,2
+Male,35-44,Diploma,<1 hour,Weekly,4,4,4,3,3,3,3,3,3,3,3,3,3,3,4,3,3,4
+Male,25-34,Undergraduate,3-4 hours,Occasionally,5,5,5,3,3,3,3,3,4,3,3,3,4,4,4,4,4,4
+Male,18-24,Undergraduate,>6 hours,Weekly,3,3,3,2,3,3,3,3,3,2,3,3,3,3,2,3,2,3
+Male,35-44,Undergraduate,>6 hours,Weekly,3,3,3,3,2,3,3,3,3,2,2,2,3,3,3,3,3,3
+Male,18-24,Diploma,3-4 hours,Weekly,3,3,3,2,2,2,3,2,3,2,2,2,3,2,3,3,3,3
+Male,25-34,High School,>6 hours,Rarely,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,5-6 hours,Monthly,4,4,3,3,2,2,2,3,2,3,3,3,3,3,3,3,4,3
+Male,18-24,High School,>6 hours,Occasionally,4,5,5,3,4,4,3,3,3,4,4,4,3,3,4,4,4,4
+Female,18-24,Postgraduate,3-4 hours,Weekly,5,5,5,3,3,4,2,2,2,3,4,3,3,3,3,3,3,3
+Female,18-24,Postgraduate,3-4 hours,Occasionally,3,3,3,3,3,3,2,2,2,3,3,3,2,3,2,2,3,3
+Female,18-24,Undergraduate,3-4 hours,Monthly,4,4,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Occasionally,4,5,4,2,3,3,3,4,4,4,4,4,3,3,3,3,3,3
+Female,18-24,Undergraduate,5-6 hours,Monthly,5,5,5,4,3,3,4,4,4,4,3,3,4,4,5,3,4,4
+Male,35-44,Undergraduate,>6 hours,Frequently,4,4,3,3,3,3,2,3,3,3,3,3,3,2,2,2,2,2
+Male,25-34,Postgraduate,<1 hour,Frequently,4,5,4,3,3,4,2,2,2,3,3,3,3,3,3,3,3,4
+Female,25-34,Undergraduate,<1 hour,Monthly,3,3,3,2,3,2,2,3,3,3,2,3,3,3,3,2,2,3
+Male,18-24,Diploma,5-6 hours,Rarely,3,3,3,3,3,3,3,3,2,2,2,2,2,3,3,2,2,2
+Male,45+,Undergraduate,3-4 hours,Weekly,4,4,4,4,4,4,2,2,2,2,2,3,3,3,3,4,3,4
+Male,25-34,Postgraduate,3-4 hours,Occasionally,4,4,4,3,3,3,2,2,3,3,3,3,3,3,2,2,3,2
+Male,25-34,Postgraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Female,18-24,High School,1-2 hours,Occasionally,4,4,4,3,3,2,2,2,3,3,3,3,3,3,2,3,2,2
+Male,18-24,Diploma,<1 hour,Weekly,3,3,3,2,2,2,2,2,3,2,2,2,3,2,2,2,2,2
+Female,18-24,Undergraduate,1-2 hours,Monthly,4,4,4,2,2,2,2,2,2,3,3,3,2,2,2,3,3,3
+Female,45+,Others,1-2 hours,Weekly,5,5,5,3,3,3,3,3,3,4,4,4,4,4,3,3,3,3
+Female,45+,Diploma,3-4 hours,Monthly,3,3,2,1,2,1,2,2,2,2,2,2,2,2,3,3,3,3
+Male,35-44,Postgraduate,1-2 hours,Weekly,4,4,4,2,2,3,2,3,3,3,3,3,2,3,3,2,3,3
+Male,35-44,Undergraduate,1-2 hours,Rarely,3,3,3,3,3,3,2,2,2,3,2,3,3,3,2,2,3,2
+Female,35-44,Postgraduate,5-6 hours,Rarely,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Postgraduate,>6 hours,Frequently,3,4,3,2,2,2,3,3,2,2,3,3,3,2,2,2,2,2
+Female,Below 18,High School,<1 hour,Monthly,4,4,4,2,2,3,3,3,3,2,2,2,3,3,3,4,3,3
+Female,25-34,Postgraduate,<1 hour,Monthly,4,4,3,3,3,3,2,2,2,3,3,3,3,2,2,3,2,2
+Male,25-34,Diploma,<1 hour,Monthly,4,4,4,2,3,3,3,3,3,3,4,3,3,2,3,3,3,2
+Male,18-24,Postgraduate,3-4 hours,Monthly,3,3,3,2,2,2,3,3,3,3,3,2,2,2,2,3,3,3
+Female,25-34,Diploma,>6 hours,Monthly,3,4,3,3,3,3,3,2,3,2,2,2,3,2,2,3,2,3
+Female,25-34,High School,<1 hour,Weekly,3,3,4,3,2,3,2,2,2,2,2,2,3,3,3,3,3,2
+Female,25-34,Diploma,3-4 hours,Occasionally,5,4,5,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4
+Female,18-24,Undergraduate,3-4 hours,Monthly,4,3,3,3,3,3,2,2,2,3,3,3,2,2,2,2,2,2
+Female,25-34,Undergraduate,3-4 hours,Frequently,3,2,3,2,3,2,2,2,3,2,1,2,2,1,2,1,1,1
+Female,25-34,Diploma,3-4 hours,Weekly,4,4,4,3,3,3,2,3,2,3,3,3,3,3,3,3,3,3
+Male,18-24,Postgraduate,5-6 hours,Occasionally,4,4,5,4,4,3,3,3,4,3,3,4,4,4,4,3,4,3
+Male,25-34,Undergraduate,>6 hours,Rarely,3,3,3,2,2,3,3,3,2,3,3,3,3,3,3,2,3,2
+Male,Below 18,Diploma,<1 hour,Weekly,4,4,4,3,3,3,2,2,2,2,2,3,3,3,2,3,3,3
+Female,25-34,High School,3-4 hours,Monthly,4,4,4,3,3,3,3,3,3,3,3,3,3,2,3,3,2,3
+Female,25-34,Undergraduate,3-4 hours,Weekly,3,3,3,2,3,2,2,2,2,2,2,2,1,1,1,2,2,2
+Female,25-34,Undergraduate,1-2 hours,Occasionally,3,3,4,3,2,3,2,2,2,2,2,2,2,3,3,3,2,3
+Female,Below 18,Diploma,5-6 hours,Monthly,4,4,4,2,3,3,2,2,2,3,3,3,2,2,2,2,2,2
+Male,18-24,Postgraduate,1-2 hours,Frequently,5,5,4,4,4,4,3,2,3,3,3,3,4,4,4,3,3,4
+Male,Below 18,Undergraduate,3-4 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Others,3-4 hours,Monthly,5,5,5,4,3,4,4,3,4,3,3,3,3,4,4,3,3,3
+Female,25-34,Undergraduate,>6 hours,Weekly,4,4,3,3,3,2,2,3,2,2,3,2,4,3,3,3,3,3
+Male,25-34,Undergraduate,>6 hours,Monthly,5,5,4,4,4,3,3,3,3,4,4,4,4,4,4,4,4,3
+Male,45+,Undergraduate,1-2 hours,Occasionally,4,4,4,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3
+Female,35-44,Undergraduate,>6 hours,Frequently,3,3,3,2,2,2,3,3,3,3,2,2,2,3,2,2,2,2
+Female,35-44,Undergraduate,>6 hours,Frequently,4,4,4,3,3,3,3,3,3,3,3,3,4,3,3,3,3,4
+Female,18-24,Undergraduate,5-6 hours,Monthly,4,4,4,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Undergraduate,>6 hours,Weekly,4,4,4,3,3,3,2,3,2,3,3,3,3,3,2,3,3,3
+Female,Below 18,Undergraduate,3-4 hours,Rarely,5,5,5,3,3,3,3,4,4,3,3,3,5,5,5,4,4,4
+Male,25-34,Undergraduate,1-2 hours,Weekly,5,5,4,3,2,2,3,4,4,4,4,4,4,4,4,4,4,4
+Male,25-34,Diploma,5-6 hours,Occasionally,5,5,5,3,3,4,4,4,3,4,4,4,3,3,3,3,3,3
+Female,25-34,Diploma,1-2 hours,Rarely,3,4,3,3,4,3,2,3,2,3,2,3,3,3,3,2,3,2
+Female,45+,Diploma,<1 hour,Occasionally,2,3,2,2,2,2,1,2,2,2,2,2,3,3,2,2,2,2
+Male,25-34,Undergraduate,3-4 hours,Weekly,5,4,4,3,3,3,3,2,3,3,3,3,4,4,3,4,3,4
+Female,45+,Others,<1 hour,Occasionally,4,4,4,2,2,2,3,2,3,3,3,3,3,3,3,3,3,3
+Female,18-24,Diploma,3-4 hours,Occasionally,2,2,3,1,1,1,2,1,2,2,2,1,1,1,2,2,2,2
+Male,35-44,Postgraduate,>6 hours,Monthly,4,4,4,3,4,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,18-24,Undergraduate,1-2 hours,Occasionally,4,4,4,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+Male,35-44,Undergraduate,3-4 hours,Rarely,3,3,3,2,2,2,3,3,2,2,2,2,2,2,2,2,2,2
+Male,25-34,Others,>6 hours,Occasionally,4,4,4,3,3,3,3,3,3,4,4,4,3,3,4,4,3,3
+Male,18-24,Undergraduate,>6 hours,Monthly,3,3,3,3,3,3,1,2,2,3,2,3,2,2,2,2,2,2
+Male,18-24,High School,5-6 hours,Occasionally,4,4,5,3,3,3,3,3,3,4,4,4,3,3,3,4,4,3
+Female,18-24,Diploma,3-4 hours,Occasionally,4,4,5,3,3,2,2,3,3,3,3,3,3,4,3,3,3,3
+Female,25-34,High School,5-6 hours,Monthly,4,4,3,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3
+Female,18-24,High School,5-6 hours,Weekly,4,4,4,3,2,3,2,2,2,3,3,3,2,3,2,2,2,2
+Female,35-44,Diploma,1-2 hours,Occasionally,5,4,4,2,2,2,2,2,2,2,2,3,2,3,2,3,3,3
+Female,25-34,Undergraduate,3-4 hours,Weekly,3,4,4,2,2,2,3,2,2,2,2,3,2,3,3,2,2,2
+Male,18-24,Undergraduate,5-6 hours,Monthly,4,4,4,3,4,4,2,2,2,3,4,3,3,3,3,3,3,3
+Female,45+,Postgraduate,3-4 hours,Monthly,4,4,4,3,3,3,3,2,3,3,3,3,4,3,4,3,3,3
+Female,25-34,Undergraduate,1-2 hours,Weekly,3,4,4,3,3,3,2,2,3,3,3,3,3,3,2,3,2,3
+Male,25-34,Postgraduate,1-2 hours,Monthly,4,5,5,3,3,3,3,4,3,4,4,3,3,3,3,3,3,3
+Female,25-34,High School,1-2 hours,Occasionally,4,3,3,2,2,3,2,2,2,2,2,3,3,3,3,3,3,3
+Female,25-34,Undergraduate,1-2 hours,Frequently,3,3,5,4,3,4,3,3,3,3,3,3,2,3,3,2,2,3
+Male,18-24,High School,>6 hours,Monthly,4,3,3,2,2,3,2,2,2,2,2,2,2,2,2,2,2,2
+Male,18-24,Diploma,1-2 hours,Monthly,4,4,5,3,3,3,2,2,2,4,3,4,3,3,3,3,3,3
+Female,18-24,Diploma,3-4 hours,Monthly,4,3,3,2,2,2,3,3,3,2,3,2,3,2,2,2,2,2
+Male,18-24,Undergraduate,3-4 hours,Occasionally,3,3,3,2,3,2,1,1,2,2,2,2,3,3,3,2,3,3
+Male,35-44,Undergraduate,5-6 hours,Frequently,3,4,4,3,2,2,2,1,2,3,3,3,3,3,3,3,2,3
